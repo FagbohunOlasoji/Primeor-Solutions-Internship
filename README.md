@@ -19,7 +19,7 @@ An end-to-end business intelligence project analyzing 51,290 order line-items (2
 - `Insights Report.pdf` — Executive summary report with strategic recommendations.
 
 ## Key Findings & Recommendations
-- **Discount-Driven Margin Erosion:** While overall margin sits at 11.61%, heavy discounting (~29%) pushed **Tables** into a **-$64.1K net loss**, and high-cost printers like the **Cubify CubeX 3D Printer Double Head Print** lost **-$8,879.97**.
+- **Discount-Driven Margin Erosion:** While overall margin sits at 11.61%, heavy discounting (~29%) pushed **Tables** into a **-$64.1K net loss**, and high-cost printers like the **Cubify CubeX 3D Printer Double Head Print** lost **$8,879.97**.
 - **Top Growth Drivers:** **Technology** leads revenue ($4.74M), **Consumer** drives 51.04% of profit share, **Central** leads regional sales ($2.82M), and monthly revenue peaks in **November** ($1.59M).
 - **Action Plan:** Enforce a 15%–20% discount cap on loss-making lines, bundle low-margin furniture with high-margin Office Supplies, and prioritize Q4 inventory readiness for top Technology SKUs.
 
